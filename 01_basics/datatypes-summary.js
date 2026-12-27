@@ -29,3 +29,20 @@ const myFunction = function(){
 }
 
 console.log(typeof bigNumber)
+//********************* */
+//Stack (Premitive).Heap (Non-Primitive)
+let myName = "vishnu"
+let anotherName = myName
+anotherName = "raj"
+console.log(anotherName)
+console.log(myName)
+
+let userOne ={
+    email:"user@google.com",
+    upi:"user*pytmx"
+}
+
+let userTwo = userOne
+userTwo.email="vishnu@google.com"
+console.log(userTwo.email)
+console.log(userOne.email)
