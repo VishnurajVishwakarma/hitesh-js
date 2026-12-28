@@ -74,3 +74,4 @@ const { courseTeacher : Teacher } = course
 
 //console.log(courseTeacher)
 console.log(Teacher)
+
